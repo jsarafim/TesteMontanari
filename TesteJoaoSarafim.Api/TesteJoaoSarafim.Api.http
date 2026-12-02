@@ -1,0 +1,6 @@
+@TesteJoaoSarafim.Api_HostAddress = http://localhost:5213
+
+GET {{TesteJoaoSarafim.Api_HostAddress}}/api/exchange-rates?from=USD&to=BRL&startDate=2025-09-01&endDate=2025-09-05
+Accept: application/json
+
+###

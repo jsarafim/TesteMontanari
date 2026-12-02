@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TesteJoaoSarafim.Api/TesteJoaoSarafim.Api.csproj" />
+  <Project Path="TesteJoaoSarafim.Application/TesteJoaoSarafim.Application.csproj" />
+  <Project Path="TesteJoaoSarafim.Domain/TesteJoaoSarafim.Domain.csproj" />
+  <Project Path="TesteJoaoSarafim.Infrastructure/TesteJoaoSarafim.Infrastructure.csproj" />
+</Solution>

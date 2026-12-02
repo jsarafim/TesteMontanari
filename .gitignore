@@ -1,0 +1,80 @@
+# Arquivos gerados pelo Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# Resultados de compilação
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Resultados de testes e cobertura
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+coverage.json
+coverage.xml
+coverage.cobertura.xml
+
+# Pacotes NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Logs da aplicação
+logs/
+*.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.bak
+*.cache
+*.pid
+*.lock
+*~
+~$*
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arquivos do Rider e outras IDEs
+.idea/
+*.sln.iml
+_ReSharper*/
+*.DotSettings.user
+
+# Bancos locais e arquivos do SQL Server
+*.mdf
+*.ldf
+*.ndf
+
+# Segredos locais
+secrets.json
+appsettings.Local.json
+
+# Arquivos de publicação
+publish/
+artifacts/
+
+# Certificados locais
+*.pfx
+*.p12
+*.cer
+*.key
+
+# Ferramentas locais do .NET
+.config/dotnet-tools.json.user
